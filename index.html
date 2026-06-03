@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://fontsforweb.com/font/makecss/?id=9785">
+    <link rel="stylesheet" href="icon.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <div class="title">
+                <img src="logo.png" alt="logo">
+                <h1>TaskFlow</h1>
+            </div>
+            <div class="search">
+                <i class="icon-search"></i>
+                <input type="text" placeholder="Search tasks...">
+            </div>
+        </header>
+        <div class="add-task">
+            <div class="add">
+                <i class="icon-task"></i>
+                <input type="text" placeholder="Add a new task...">
+            </div>            
+            <button>Add <i class="icon-add"></i></button>
+        </div>
+        <ul style="list-style: none;">
+            <li>
+                <label class="task">
+                    <div class="check checkout"><i class="icon-check"></i></div>
+                    <span class="task-text">Eat</span>
+                </label>
+                <button class="edit"><i class="icon-edit"></i></button>
+                <button class="dlt"><i class="icon-dlt"></i></button>
+            </li>
+            <li>
+                <label class="task">
+                    <div class="check checkout"><i class="icon-check"></i></div>
+                    <div class="task-text">sleep</div>
+                </label>
+                <button class="edit"><i class="icon-edit"></i></button>
+                <button class="dlt"><i class="icon-dlt"></i></button>
+            </li>
+        </ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
